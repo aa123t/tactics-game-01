@@ -1,0 +1,42 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#102a2d">
+  <title>BRASSWAKE — The Drowned Engine</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+  <div id="app">
+    <header class="masthead">
+      <div class="wordmark"><span class="brand-mark">◈</span><div><h1>BRASSWAKE<span>TACTICAL EXPEDITIONS</span></h1></div></div>
+      <div class="operation"><span class="eyebrow" id="chapter">OPERATION 01 / 04</span><strong id="map-title">THE SALTWORKS</strong></div>
+      <div class="header-actions"><span id="round" class="round">ROUND 01</span><button id="sound" aria-label="Toggle synthesized audio">SOUND OFF</button><button id="help" aria-label="Open field manual">? FIELD MANUAL</button></div>
+    </header>
+    <div class="initiative"><span class="initiative-label">TURN<br><b>ORDER</b></span><div id="turn-order"></div><div class="objective"><span class="eyebrow">MISSION OBJECTIVE</span><strong id="objective">Break the dredger blockade</strong><span id="remaining"></span></div></div>
+    <main>
+      <section class="battlefield" aria-label="Tactical battlefield">
+        <div class="board-heading"><span><i class="status-dot"></i><b id="phase">YOUR SQUAD / PLAN & EXECUTE</b></span><span id="map-subtitle">TIDAL SECTOR 07 · LOW WATER</span></div>
+        <canvas id="board" width="936" height="496" tabindex="0" aria-label="9 by 7 tactical board. Arrows move cursor; Enter selects; M move, F attack, Q skill, E end round."></canvas>
+        <div id="hover-card" class="hover-card" aria-live="polite"></div>
+        <div class="board-footer"><span><i class="key">M</i> MOVE <i class="key">F</i> ATTACK <i class="key">Q</i> SIGNATURE</span><span><i class="legend move"></i> REACHABLE <i class="legend attack"></i> FIRING ARC <i class="legend danger"></i> HAZARD</span><span id="terrain-hint">SELECT A UNIT TO BEGIN</span></div>
+      </section>
+      <aside>
+        <div class="panel-label"><span>FIELD COMMAND</span><span id="unit-counter">4 OPERATORS</span></div>
+        <section id="unit-panel"></section>
+        <div class="action-grid"><button id="move" title="Move (M)"><span>M</span> REPOSITION</button><button id="attack" title="Attack (F)"><span>F</span> FIRE</button><button id="ability" title="Signature skill (Q)"><span>Q</span> SIGNATURE</button><button id="overwatch" title="Overwatch (W)"><span>W</span> OVERWATCH</button></div>
+        <div id="ability-note" class="ability-note"></div>
+        <div class="log-heading"><span>LIVE COMBAT LOG</span><span class="live-dot">● RECORDING</span></div>
+        <div id="combat-log" aria-live="polite"></div>
+        <button id="end-turn" class="end-turn">END SQUAD TURN <span>E →</span></button>
+      </aside>
+    </main>
+    <footer><span>THE DROWNED ENGINE <b> / </b> A FOUR-CHAPTER CAMPAIGN</span><div id="campaign"></div><span>1–4 SELECT · ARROWS + ENTER · R RESTART</span></footer>
+  </div>
+  <dialog id="manual"><button class="close-dialog">CLOSE ×</button><span class="eyebrow">BRASSWAKE / FIELD NOTES</span><h2>Every angle is an advantage.</h2><p>Defeat every red dredger to secure a sector. Each operator has 2 action points per round. Moving costs 1 AP, firing costs 1 AP. Signature skills cost 1 AP and have a 2-round cooldown. Overwatch spends your remaining AP and fires once when an enemy enters range.</p><div class="manual-columns"><p><b>THE FOUR OPERATORS</b><br>KEEL / heavy anchor: pushes targets into hazards.<br>LANTERN / tall surveyor: marks targets for +3 damage.<br>CINDER / twin-coil gunner: detonates a cross of cells.<br>MENDER / wide shield: repairs and shields nearby allies.</p><p><b>READ THE GROUND</b><br>High ground: +15% accuracy, +1 range.<br>Half cover: −25% accuracy. Full: −40%.<br>Side or rear angle: +30% critical damage.<br>Brine / oil: 3 damage on entry; push for +4.<br>Crates: absorb shots, break after two hits.<br>Smoke: −20% accuracy for either side.</p></div><p><b>KEYBOARD</b> 1–4 select operators · M move · F fire · Q signature · W overwatch · E end round · arrows move board cursor · Enter act · Esc cancel · R restart. Tab reaches every button. Click enemies to preview; click again to commit. Friendly fire is disabled.</p><p>Four distinct sectors: Saltworks → Crown Causeway → Oil Cathedral → The Last Lock. Your crew is restored at each checkpoint. No outside assets. All sound is synthesized locally.</p></dialog>
+  <dialog id="result"><div id="result-body"></div></dialog>
+  <script type="module" src="./js/main.js"></script>
+</body>
+</html>
