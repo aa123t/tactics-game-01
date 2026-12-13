@@ -2,6 +2,10 @@
 ![Rank](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600/rank.svg)
 ![Reward](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600/reward.svg)
 
+[![make.fun](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600)
+[![Repository rank](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600/aa123t/tactics-game-01/rank.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600/leaderboard)
+[![Repository reward](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600/aa123t/tactics-game-01/reward.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600)
+
 # BRASSWAKE — The Drowned Engine
 
 A complete, original, four-chapter turn-based tactics game. Lead four brass-clad salvage operators through a flooded industrial archipelago. Mark a lockwarden, knock it into caustic brine, and cover your crossing with reaction fire. Original Canvas silhouettes, procedural terrain details and locally synthesized Web Audio; no external game assets, dependencies, build step or network services.
